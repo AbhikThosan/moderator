@@ -3,7 +3,7 @@ const fs = require("fs");
 const sqlite3 = require("sqlite3").verbose();
 
 // Define database file path
-const DB_PATH = path.join(__dirname, "../../data/database.db");
+const DB_PATH = path.join(__dirname, "../../data/database.sqlite");
 
 // Ensure data directory exists
 if (!fs.existsSync(path.dirname(DB_PATH))) {
